@@ -1,0 +1,9 @@
+Package: com.icraze.igadblock
+Name: IGAdBlock
+Version: 1.0
+Architecture: iphoneos-arm
+Description: Block ads within the Instagram app
+Maintainer: iCraze
+Author: iCraze
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
